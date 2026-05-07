@@ -1,0 +1,18 @@
+# Ignore everything
+*
+
+# But allow these:
+!app.py
+!.gitignore
+!README.md
+!requirements.txt
+!.venv/src/
+!.venv/src/**
+
+# Always ignore these even if inside src
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.env
+data/vector_store/
+.ipynb_checkpoints/
